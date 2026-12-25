@@ -17,7 +17,7 @@
     "astro": "^7.5.3",
     "bootstrap": "^5.3.9",
     "feather-icons": "^4.29.2",
-    "sass": "^1.108.2"
+    "sass": "^2.3.0"
   },
   "devDependencies": {
     "prettier": "^3.10.3"
