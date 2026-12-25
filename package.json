@@ -13,14 +13,14 @@
     "test": "echo \"Write tests!\""
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "^7.4.11",
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.5.3",
     "bootstrap": "^5.3.9",
     "feather-icons": "^4.29.2",
     "sass": "^1.108.2"
   },
   "devDependencies": {
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.3"
   },
   "overrides": {
     "qs": "^6.14.1"
